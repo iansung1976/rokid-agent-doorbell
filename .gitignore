@@ -1,0 +1,16 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.DS_Store
+# Never commit signing keys, built APKs or credentials
+*.p12
+*.jks
+*.keystore
+*.apk
+*.aab
+.env*
+.clasp.json
+.clasprc.json

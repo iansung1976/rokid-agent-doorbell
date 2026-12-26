@@ -1,0 +1,7 @@
+{
+  "note": "Shared HMAC test vector: Kotlin EnvelopeTest and Node harness must agree. NOT a real secret.",
+  "secret": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "payload": "{\"id\":\"3f2b8c1e-9a4d-4c7e-8f10-2b6a5d9e1c03\",\"device_id\":\"my-rokid-phone\",\"text\":\"提醒我下午三點打電話給\\\"會計師\\\"\\n帶 C:\\\\護照 🙂\",\"created_at\":\"2026-12-20T11:43:30+08:00\",\"source\":\"rokid-xiaomi-plugin\",\"plugin_version\":\"0.2.0\"}",
+  "sig": "1f6dc60f432eb9fa7500d2a8e7504bbd8410bb347cc03ce0b018bcdcd79563ee",
+  "envelope": "{\"payload\":\"{\\\"id\\\":\\\"3f2b8c1e-9a4d-4c7e-8f10-2b6a5d9e1c03\\\",\\\"device_id\\\":\\\"my-rokid-phone\\\",\\\"text\\\":\\\"提醒我下午三點打電話給\\\\\\\"會計師\\\\\\\"\\\\n帶 C:\\\\\\\\護照 🙂\\\",\\\"created_at\\\":\\\"2026-12-20T11:43:30+08:00\\\",\\\"source\\\":\\\"rokid-xiaomi-plugin\\\",\\\"plugin_version\\\":\\\"0.2.0\\\"}\",\"sig\":\"1f6dc60f432eb9fa7500d2a8e7504bbd8410bb347cc03ce0b018bcdcd79563ee\"}"
+}

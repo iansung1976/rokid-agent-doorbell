@@ -1,0 +1,16 @@
+Rokid Agent Doorbell (小蜜卡門鈴)
+Copyright 2026 the Rokid Agent Doorbell author
+
+Licensed under the Apache License, Version 2.0.
+
+This product is a plugin for Rokid Nexus and links its SDK:
+
+  Rokid Nexus
+  Copyright 2026 Anezium (https://github.com/Anezium/Rokid-Nexus)
+  Licensed under the Apache License, Version 2.0.
+
+The file gradle/plugin-release-signing.gradle and the Android resource and
+manifest structure of plugin/ are adapted from the Rokid Nexus repository and
+its sample plugin.
+
+This project is not affiliated with Rokid, Xiaomi, Google or Anezium.
